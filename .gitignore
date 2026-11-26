@@ -1,0 +1,11 @@
+# One Honest Line — ignore local run artefacts and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+output/
+entry.txt
+*.log
+.DS_Store
+Thumbs.db
+.venv/
+venv/
